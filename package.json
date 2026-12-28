@@ -4,7 +4,6 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "slack:bridge": "node slack-bridge.js",
     "autopilot:start": "bash ./scripts/autopilot.sh start",
     "autopilot:stop": "bash ./scripts/autopilot.sh stop",
     "autopilot:status": "bash ./scripts/autopilot.sh status",
@@ -29,7 +28,6 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@slack/bolt": "^4.6.0",
     "dotenv": "^17.2.4",
     "js-yaml": "^4.1.1"
   },
